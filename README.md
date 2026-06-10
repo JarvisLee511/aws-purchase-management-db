@@ -1,10 +1,17 @@
 # AWS Purchase-Management Database (SQL)
 
-**A normalized relational database design for a cloud purchase-management workflow.**
+> A normalized MySQL schema (12 linked tables) modeling an end-to-end cloud purchase-management workflow.
 
-> Author: Che-Wei Lee · MS in Data Analytics Engineering, Northeastern University
+`MySQL` · `SQL` · relational modeling · normalization · ER design
 
-A clean **MySQL** schema modeling how a cloud reseller / provider tracks customers, their AWS accounts, service purchases, billing, payments, support, and usage. The design is normalized into **12 linked tables** with primary/foreign keys and a many-to-many junction table, covering the full **customer → account → purchase → invoice → payment** lifecycle.
+**Che-Wei Lee** — M.S. in Data Analytics Engineering, Northeastern University
+
+## Highlights
+
+- Designed a **normalized MySQL database with 12 linked tables** — customers, accounts, services, purchases, invoices, payments, usage, support tickets, employees, and regions.
+- Modeled the full **customer → account → purchase → invoice → payment** lifecycle with proper **PK/FK constraints** and a **many-to-many junction table**.
+- Captured **price-at-purchase separately from catalog price** so historical billing stays correct even when prices change.
+- Documented the design with an **ER diagram** (rendered below) and shipped runnable schema + sample data.
 
 ---
 
